@@ -8,7 +8,7 @@
 
 | 资源 | 适合人群 | 学习重点 |
 | --- | --- | --- |
-| [OWASP Top 10:2025](https://top10.owasp.org/2025) | 所有 Web 开发者 | 最常见的 10 类 Web 安全风险，写代码前必读。2025 年版新增“软件供应链失败”（第 3 位，覆盖依赖、构建系统和分发渠道被攻破）和“异常情况处理不当”（第 10 位）；“安全配置错误”升到第 2 位（[项目主页](https://owasp.org/projects/top-ten)） |
+| [OWASP Top 10:2025](https://top10.owasp.org/2025/) | 所有 Web 开发者 | 最常见的 10 类 Web 安全风险，写代码前必读。2025 年版新增“软件供应链失败”（第 3 位，覆盖依赖、构建系统和分发渠道被攻破）和“异常情况处理不当”（第 10 位）；“安全配置错误”升到第 2 位（[项目主页](https://owasp.org/projects/top-ten)） |
 | [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | 开发者 | 按主题给出的安全编码速查：认证、会话、输入校验、加密等（[GitHub](https://github.com/OWASP/CheatSheetSeries)） |
 | [OpenSSF：Developing Secure Software（LFD121）](https://training.linuxfoundation.org/training/developing-secure-software-lfd121/) | 想系统学安全开发的程序员 | OpenSSF 开发、Linux 基金会提供的免费自学课程（16–20 小时）：安全设计原则、输入校验、供应链安全、静态与动态分析、威胁建模和密码学，有测验、实验和期末考试 |
 | [PortSwigger Web Security Academy](https://portswigger.net/web-security) | 想系统学 Web 安全的人 | Burp Suite 团队的免费课程，每类漏洞都有讲解 + 在线实验室，质量公认最好 |

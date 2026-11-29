@@ -7,7 +7,7 @@
 | 资源 | 方向 | 主分类 |
 | --- | --- | --- |
 | [CS-Notes](https://github.com/CyC2018/CS-Notes) | 计算机基础 | [计算机科学基础](02-computer-science.md) |
-| [labuladong 的算法笔记](https://labuladong.online/algo/) | 算法套路 | [算法与面试](04-algorithms-interviews.md) |
+| [labuladong 的算法笔记](https://labuladong.online/) | 算法套路 | [算法与面试](04-algorithms-interviews.md) |
 | [hello-algo](https://github.com/krahets/hello-algo) | 动画图解算法 | [算法与面试](04-algorithms-interviews.md) |
 | [CS 自学指南](https://csdiy.wiki/) | 名校 CS 课程地图 | [计算机科学基础](02-computer-science.md) |
 | [Datawhale：self-llm / happy-llm / llm-universe](https://github.com/datawhalechina) | 大模型原理与应用 | [AI、机器学习和数据科学](06-ai-ml-data.md) |
