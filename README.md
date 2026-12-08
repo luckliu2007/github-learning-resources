@@ -5,6 +5,8 @@
 [![Link Check](https://github.com/luckliu2007/github-learning-resources/actions/workflows/link-check.yml/badge.svg)](https://github.com/luckliu2007/github-learning-resources/actions/workflows/link-check.yml)
 [![Last Commit](https://img.shields.io/github/last-commit/luckliu2007/github-learning-resources.svg)](https://github.com/luckliu2007/github-learning-resources/commits)
 
+**简体中文** · [English](README.en.md)
+
 一份按学习目标分类的高质量 GitHub 学习资源导航。
 
 本仓库只整理公开项目链接、学习顺序和使用建议，不复制原项目内容。
@@ -33,6 +35,14 @@
 AI 编程助手已经是日常工具，但研究显示：让 AI 直接写代码，任务完成得差不多快，学到的却明显更少，调试能力差距最大。开始之前先读 **[AI 时代怎么学（2026）](ai-era-learning.md)**：研究证据、七条学习规则、各分类怎么配合 AI 学，以及一周节奏示例。
 
 ## 快速学习路线
+
+```mermaid
+flowchart LR
+    A["1 新手起步<br/>AI 时代怎么学 · Git 与 GitHub · 第一次贡献"] --> B["2 计算机基础<br/>CS50x · OSSU"]
+    B --> C["3 编程和项目实践<br/>freeCodeCamp · build-your-own-x"]
+    C -->|"准备求职"| D["4 面试和系统设计<br/>coding-interview-university · system-design-primer"]
+    C -->|"选定方向"| E["5 Web、AI、数据方向<br/>微软 For Beginners 系列 · CS336"]
+```
 
 ### 1. 新手起步
 
